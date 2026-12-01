@@ -1,6 +1,6 @@
 // File ini di-generate otomatis dari Google Sheets.
 // Jangan edit manual, perubahan akan tertimpa.
-// Terakhir diperbarui: 2026-11-30T17:13:02.324Z
+// Terakhir diperbarui: 2026-12-01T17:13:01.418Z
 
 var kalender = [
   [
